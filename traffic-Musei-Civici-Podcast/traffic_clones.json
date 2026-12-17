@@ -6098,14 +6098,14 @@
       "uniques": 9
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 8,
-      "uniques": 6
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 7,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 8,
+      "uniques": 6
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",
